@@ -224,24 +224,13 @@ pages.push(
     ] },
 );
 
-// Branch locations (suburb-level). Contact details use the site-wide phone/email.
+// Branch locations (suburb-level).
 const branches = [
-  { city: 'Melbourne CBD', state: 'VIC', lat: -37.8136, lng: 144.9631 },
-  { city: 'Sunshine', state: 'VIC', lat: -37.7880, lng: 144.8330 },
-  { city: 'Mickleham', state: 'VIC', lat: -37.5400, lng: 144.8900 },
-  { city: 'Dandenong', state: 'VIC', lat: -37.9875, lng: 145.2150 },
-  { city: 'Sydney', state: 'NSW', lat: -33.8688, lng: 151.2093 },
-  { city: 'Liverpool', state: 'NSW', lat: -33.9200, lng: 150.9230 },
-  { city: 'Eastern Creek', state: 'NSW', lat: -33.8030, lng: 150.8520 },
-  { city: 'Darwin', state: 'NT', lat: -12.4634, lng: 130.8456 },
-  { city: 'Perth', state: 'WA', lat: -31.9505, lng: 115.8605 },
-  { city: 'Kalgoorlie', state: 'WA', lat: -30.7490, lng: 121.4660 },
   { city: 'Brisbane', state: 'QLD', lat: -27.4698, lng: 153.0251 },
   { city: 'Townsville', state: 'QLD', lat: -19.2590, lng: 146.8169 },
   { city: 'Rockhampton', state: 'QLD', lat: -23.3780, lng: 150.5100 },
   { city: 'Cairns', state: 'QLD', lat: -16.9186, lng: 145.7781 },
   { city: 'Bundaberg', state: 'QLD', lat: -24.8661, lng: 152.3489 },
-  { city: 'Adelaide', state: 'SA', lat: -34.9285, lng: 138.6007 },
 ];
 
 const news = [

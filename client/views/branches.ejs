@@ -16,7 +16,7 @@
         <% if (!list.length) { %><p class="empty">No branches match “<%= q %>”. <a href="/branches">Show all</a></p><% } %>
         <ul class="branch-list">
           <% list.forEach(function (b) { %>
-            <% var ph = b.phone || site.phone; %><li><span class="bar"></span><div><strong><%= b.city %></strong><span><%= place(b.address, b.state, b.country) %></span></div><% if (ph) { %><a href="tel:<%= ph.replace(/\s/g, '') %>"><%- icon('phone') %> <%= ph %></a><% } %></li>
+            <li><span class="bar"></span><div><strong><%= b.city %></strong><span><%= place(b.address, b.state, b.country) %></span></div></li>
           <% }) %>
         </ul>
       </div>
