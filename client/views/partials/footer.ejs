@@ -35,7 +35,6 @@
     <ul>
       <li><a href="/privacy">Privacy policy</a></li>
       <li><a href="/terms">Terms of use</a></li>
-      <% if (site.phone) { %><li><a href="tel:<%= site.phone.replace(/\s/g, '') %>"><%= site.phone %></a></li><% } %>
       <li><span>&copy; <%= new Date().getFullYear() %> <%= site.name %></span></li>
     </ul>
   </div>
